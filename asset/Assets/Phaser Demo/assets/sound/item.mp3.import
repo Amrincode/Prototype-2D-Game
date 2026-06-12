@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c1g5we2k8jemj"
+path="res://.godot/imported/item.mp3-df113c487c3b8da11e60370bed16738b.mp3str"
+
+[deps]
+
+source_file="res://asset/Assets/Phaser Demo/assets/sound/item.mp3"
+dest_files=["res://.godot/imported/item.mp3-df113c487c3b8da11e60370bed16738b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

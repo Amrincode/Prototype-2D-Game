@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dfhqrjxtw4sxp"
+path="res://.godot/imported/slash.mp3-216400790fa7729352c53b637e6e0265.mp3str"
+
+[deps]
+
+source_file="res://asset/Assets/Phaser Demo/assets/sound/slash.mp3"
+dest_files=["res://.godot/imported/slash.mp3-216400790fa7729352c53b637e6e0265.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bw0etprq4pvvg"]
+
+[ext_resource type="Script" uid="uid://c5bg7370a6sxy" path="res://Scene/world_room.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://1qh5asdbht1j" path="res://Scene/Player.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://bukv0u0o43aws" path="res://Scene/enemy.tscn" id="3"]
+
+[node name="WorldRoom" type="Node2D" unique_id=2109665303]
+script = ExtResource("1")
+
+[node name="Player" parent="." unique_id=1966629536 instance=ExtResource("2")]
+position = Vector2(238, 472)
+scale = Vector2(2, 2)
+
+[node name="HollowTreant" parent="." unique_id=1777219885 instance=ExtResource("3")]
+position = Vector2(832, 294)
+scale = Vector2(2.4, 2.4)
+
+[node name="CollisionShape2D" parent="HollowTreant" index="1" unique_id=945177369]
+scale = Vector2(0.5, 0.5)
+
+[editable path="HollowTreant"]

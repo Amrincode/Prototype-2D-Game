@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bukv0u0o43aws"]
+
+[ext_resource type="Script" uid="uid://c33n2d1s1rx31" path="res://Enemy.gd" id="1_4jekx"]
+[ext_resource type="Texture2D" uid="uid://dr6o34viv5tki" path="res://asset/Assets/PNG/spritesheets/treant/idle/treant-idle-front.png" id="2_s685e"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n6qjc"]
+atlas = ExtResource("2_s685e")
+region = Rect2(0, 0, 31, 35)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vmi60"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n6qjc")
+}],
+"loop": true,
+"name": &"front_idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hti8k"]
+size = Vector2(113, 86)
+
+[node name="Enemy" type="Area2D" unique_id=1817290851]
+script = ExtResource("1_4jekx")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=649358960]
+sprite_frames = SubResource("SpriteFrames_vmi60")
+animation = &"front_idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=945177369]
+position = Vector2(1, 5)
+shape = SubResource("RectangleShape2D_hti8k")

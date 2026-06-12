@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://bbkmhtb6dsq2x"]
+
+[ext_resource type="Script" uid="uid://joi075wxngrh" path="res://Scene/UI/dialog_box.gd" id="1"]
+[ext_resource type="FontFile" uid="uid://bbuepbciwatwe" path="res://asset/dungeonmode/font/dungeon-mode.ttf" id="2"]
+
+[sub_resource type="Theme" id="theme"]
+default_font = ExtResource("2")
+default_font_size = 16
+
+[sub_resource type="StyleBoxFlat" id="dialog"]
+bg_color = Color(0.035, 0.059, 0.09, 0.98)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.67, 0.5, 0.3, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+
+[node name="DialogBox" type="Control" unique_id=832508763]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = SubResource("theme")
+script = ExtResource("1")
+
+[node name="Panel" type="Panel" parent="." unique_id=2121839711]
+layout_mode = 0
+offset_left = 116.0
+offset_top = 382.0
+offset_right = 1036.0
+offset_bottom = 584.0
+theme_override_styles/panel = SubResource("dialog")
+
+[node name="Body" type="Label" parent="Panel" unique_id=748705259]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 22.0
+offset_right = 874.0
+offset_bottom = 145.0
+theme_override_colors/font_color = Color(0.84, 0.88, 0.92, 1)
+theme_override_font_sizes/font_size = 18
+text = "Dialogue"
+
+[node name="Hint" type="Label" parent="Panel" unique_id=630970313]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 166.0
+offset_right = 670.0
+offset_bottom = 192.0
+theme_override_colors/font_color = Color(0.55, 0.65, 0.76, 1)
+theme_override_font_sizes/font_size = 13
+text = "Press Enter to continue."
+
+[node name="Engage" type="Label" parent="Panel" unique_id=368512429]
+layout_mode = 0
+offset_left = 690.0
+offset_top = 162.0
+offset_right = 874.0
+offset_bottom = 192.0
+theme_override_colors/font_color = Color(0.94, 0.69, 0.4, 1)
+theme_override_font_sizes/font_size = 15
+text = "[F] ENGAGE"
+horizontal_alignment = 2

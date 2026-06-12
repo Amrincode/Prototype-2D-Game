@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://tr64a8xubwhg"
+path="res://.godot/imported/item.ogg-38809fbec9acc3c7b0975dcdc7b70eb0.oggvorbisstr"
+
+[deps]
+
+source_file="res://asset/Assets/Phaser Demo/assets/sound/item.ogg"
+dest_files=["res://.godot/imported/item.ogg-38809fbec9acc3c7b0975dcdc7b70eb0.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
